@@ -1,21 +1,51 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Truy Xuất Mùa Xuân - Nông Nghiệp Số
 
-# Run and deploy your AI Studio app
+Dự án ứng dụng web truy xuất nguồn gốc nông sản kết hợp trải nghiệm tương tác số chào đón năm mới (Xuân 2026), được xây dựng với React và Vite.
 
-This contains everything you need to run your app locally.
+## 🌟 Tính Năng Đặc Biệt
 
-View your app in AI Studio: https://ai.studio/apps/drive/10iEUTfsiekBd9i9xY_hANwK-3TMG-ZMb
+-   **Hiệu ứng Quét (Scanner Effect):** Mô phỏng quá trình quét mã truy xuất nguồn gốc với giao diện hiện đại.
+-   **Câu Đối Tết (Tet Couplet):** Hiệu ứng câu đối chúc mừng năm mới đầy ý nghĩa văn hóa.
+-   **Nền Động (Particle Background):** Hiệu ứng hạt tương tác tạo chiều sâu cho giao diện.
+-   **Trình Chiếu (Slideshow):** Hiển thị hình ảnh hoạt động/sản phẩm đẹp mắt.
+-   **Giao Diện Responsive:** Tối ưu hiển thị trên mọi thiết bị.
 
-## Run Locally
+## 🛠 Công Nghệ Sử Dụng
 
-**Prerequisites:**  Node.js
+-   **Core:** [React](https://react.dev/), [Vite](https://vitejs.dev/)
+-   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+-   **Icons:** [Lucide React](https://lucide.dev/)
+-   **Deploy:** [Vercel](https://vercel.com/)
 
+## 🚀 Cài Đặt & Chạy Local
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# truy-xuat-mua-xuan
+1.  **Clone dự án:**
+    ```bash
+    git clone https://github.com/hdkhoa1302/truy-xuat-mua-xuan.git
+    cd truy-xuat-mua-xuan
+    ```
+
+2.  **Cài đặt dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Chạy server phát triển:**
+    ```bash
+    npm run dev
+    ```
+    Truy cập tại: `http://localhost:5173`
+
+## 📦 Build & Deploy
+
+Để build dự án cho production:
+
+```bash
+npm run build
+```
+
+Dự án đã được cấu hình sẵn để deploy dễ dàng lên **Vercel**.
+
+## 📄 Bản Quyền
+
+© 2026 Trung Tâm Nông Nghiệp Số. All rights reserved.
