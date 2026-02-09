@@ -33,8 +33,6 @@ Dự án ứng dụng web truy xuất nguồn gốc nông sản kết hợp tr�
 3.  **Chạy server phát triển:**
     ```bash
     npm run dev
-    ```
-    Truy cập tại: `http://localhost:5173`
 
 ## 📦 Build & Deploy
 
